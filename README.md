@@ -71,11 +71,11 @@ I believe good data science goes beyond achieving a high model accuracy.
 
 A useful solution should answer three questions:
 
-1. **What is happening in the data?**
-2. **Why is it happening?**
-3. **What should we do about it?**
+1. **What is the data supposed to answer?**
+2. **What part of the data answer the question best?**
+3. **How best can be go about it?**
 
-My goal is therefore to build projects that demonstrate not only technical ability, but also the ability to translate data into useful decisions.
+My goal is therefore to build projects that demonstrate not only technical ability, but also the ability to translate relevant data into useful decisions.
 
 ---
 
