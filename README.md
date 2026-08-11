@@ -10,7 +10,7 @@ I am particularly interested in building end to end data solutions, from collect
 
 ---
 
-## 🚀 What I'm Currently Working On
+## 📊 What I'm Currently Working On 📈
 
 - Strengthening my skills in **Machine Learning and Deep Learning**
 - Building **end to end Data Engineering pipelines**
@@ -23,19 +23,19 @@ I am particularly interested in building end to end data solutions, from collect
 
 ## 🧠 Technical Skills
 
-### Programming
+### Programming 💻
 `Python` `R` `SQL`
 
-### Data Science & Machine Learning
+### Data Science & Machine Learning 🕹️
 `Pandas` `NumPy` `Scikit-learn` `XGBoost` `TensorFlow` `Keras`
 
-### Data Analysis & Statistics
+### Data Analysis & Statistics 📊
 `Regression Analysis` `Statistical Modeling` `Exploratory Data Analysis` `Feature Engineering` `Data Visualization`
 
-### Development & Tools
+### Development & Tools 🖥️
 `Git` `GitHub` `VS Code` `Jupyter Notebook` `Streamlit`
 
-### Currently Exploring
+### Currently Exploring ⌚️
 `Data Engineering` `ETL Pipelines` `Deep Learning` `Cloud Technologies` `MLOps`
 
 ---
