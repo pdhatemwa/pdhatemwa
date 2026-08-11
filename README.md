@@ -40,28 +40,11 @@ I am particularly interested in building end to end data solutions, from collect
 
 ---
 
-# 🎯 Areas of Interest
-
-I'm particularly interested in:
-
-- Machine Learning
-- Data Science
-- Data Engineering
-- Artificial Intelligence
-- Predictive Analytics
-- Statistical Modeling
-- Financial and Economic Analytics
-- Cloud based Data Systems
-
----
-
 # 📚 Education
 
 ### Strathmore University
 
 **Bachelor of Science in Statistics and Data Science**
-
-Currently in my **third year**, developing a strong foundation in statistics, programming, machine learning, data analysis, and data engineering.
 
 ---
 
