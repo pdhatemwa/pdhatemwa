@@ -6,8 +6,6 @@ I'm a **BSc. Statistics and Data Science student at Strathmore University**, cur
 
 I enjoy turning data into useful insights, predictive models, and practical applications. My interests span **machine learning, statistical modeling, data engineering, predictive analytics, and applied artificial intelligence**.
 
-I am particularly interested in building end to end data solutions, from collecting and cleaning data to modeling, evaluating results, and deploying applications.
-
 ---
 
 ## 📊 What I'm Currently Working On 📈
@@ -50,15 +48,15 @@ I am particularly interested in building end to end data solutions, from collect
 
 # 🌱 My Approach
 
-I believe good data science goes beyond achieving a high model accuracy.
+I believe good data science practice goes beyond achieving high model accuracy.
 
 A useful solution should answer three questions:
 
-1. **What is the data supposed to answer?**
-2. **What part of the data answer the question best?**
-3. **How best can be go about it?**
+1. **What question is the data supposed to answer?**
+2. **What part of the data answers the question best? (feature engineering)**
+3. **How best can be go about cleaning, and storing the data to produce reliable results? (Algorithms, data structures, Data engineering, data end use)**
 
-My goal is therefore to build projects that demonstrate not only technical ability, but also the ability to translate relevant data into useful decisions.
+My goal is therefore to build projects that demonstrate not only technical ability, but also the ability to translate relevant and reliable data into useful decisions.
 
 ---
 
