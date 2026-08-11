@@ -38,14 +38,6 @@ I enjoy turning data into useful insights, predictive models, and practical appl
 
 ---
 
-# 📚 Education
-
-### Strathmore University
-
-**Bachelor of Science in Statistics and Data Science**
-
----
-
 # 🌱 My Approach
 
 I believe good data science practice goes beyond achieving high model accuracy.
