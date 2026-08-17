@@ -35,22 +35,12 @@ A useful solution should answer three questions:
 
 1. **What question is the data supposed to answer?**
 2. **What part of the data answers the question best? (feature engineering)**
-3. **How best can be go about cleaning, and storing the data to produce reliable results? (Algorithms, data structures, Data engineering, data end use)**
-
-My goal is therefore to build projects that demonstrate not only technical ability, but also the ability to translate relevant and reliable data into useful decisions.
+3. **How best can we go about cleaning, and storing the data to produce reliable results? (Algorithms, data structures, Data engineering, data end use)**
 
 ---
 
 # 🤝 Let's Connect
-
-I'm interested in connecting with professionals, researchers, recruiters, and fellow students working in:
-
 `Data Science` • `Machine Learning` • `Data Engineering` • `AI` • `Analytics`
+I'm open to **internships, graduate opportunities, collaborative projects, and research opportunities**.
 
-I'm also open to **internships, graduate opportunities, collaborative projects, and research opportunities**.
 
----
-
-### Thanks for visiting my GitHub profile! 👨🏽‍💻
-
-> *Learning by building. Improving with every project.*
