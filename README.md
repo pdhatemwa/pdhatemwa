@@ -8,17 +8,6 @@ I enjoy turning data into useful insights, predictive models, and practical appl
 
 ---
 
-## 📊 What I'm Currently Working On 📈
-
-- Strengthening my skills in **Machine Learning and Deep Learning**
-- Building **end to end Data Engineering pipelines**
-- Developing practical data science projects using real world datasets
-- Improving my understanding of **statistical modeling and predictive analytics**
-- Building deployable machine learning applications
-- Preparing for professional opportunities in **Data Science, Machine Learning, Data Engineering, and Analytics**
-
----
-
 ## 🧠 Technical Skills
 
 ### Programming 💻
