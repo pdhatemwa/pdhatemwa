@@ -1,46 +1,23 @@
 ## Hi, I'm Patrick Dhatemwa 👋
 
-### Data Science Student | Machine Learning | Data Engineering | Analytics
+**Data Science · AI Engineering · Data Engineering**
 
-I'm a **BSc. Statistics and Data Science student at Strathmore University**, currently in my final year.
+Statistics and Data Science student at Strathmore University and Operations & Data Engineer (Consultant) working on Coinz at Sentzeus.
 
-I enjoy turning data into useful insights, predictive models, and practical applications. My interests span **machine learning, statistical modeling, data engineering, predictive analytics, and applied artificial intelligence**.
+### Current work — Coinz
+- Developing Zeus, a conversational AI assistant for business intelligence.
+- Building data-driven reporting and analytics using PostgreSQL, Neon and PostHog.
+- Working on data quality, access control and application reliability.
 
----
+### Selected projects
+- **Uga Stove** — digital field data management platform in pilot.
+- **Luganda AI** — training and evaluating a language model for agricultural advice.
+- **[Retail Data Pipeline](https://github.com/pdhatemwa/Retail-data-pipeline)** — retail data engineering.
+- **[Food Delivery Optimization](https://github.com/pdhatemwa/food-delivery-optimization)** — operational analytics and business insights.
 
-## 🧠 Technical Skills
+### Tech stack
+`Python` `SQL` `R` `PostgreSQL` `Pandas` `Scikit-learn` `TensorFlow` `Hugging Face` `Next.js` `Vercel` `Git`
 
-### Programming 💻
-`Python` `R` `SQL`
+I build reliable data and AI solutions around real business problems.
 
-### Data Science & Machine Learning 🕹️
-`Pandas` `NumPy` `Scikit-learn` `XGBoost` `TensorFlow` `Keras`
-
-### Data Analysis & Statistics 📊
-`Regression Analysis` `Statistical Modeling` `Exploratory Data Analysis` `Feature Engineering` `Data Visualization`
-
-### Development & Tools 🖥️
-`Git` `GitHub` `VS Code` `Jupyter Notebook` `Streamlit`
-
-### Currently Exploring ⌚️
-`Data Engineering` `ETL Pipelines` `Deep Learning` `Cloud Technologies` `MLOps`
-
----
-
-# 🌱 My Approach
-
-I believe good data science practice goes beyond achieving high model accuracy.
-
-A useful solution should answer three questions:
-
-1. **What question is the data supposed to answer?**
-2. **What part of the data answers the question best? (feature engineering)**
-3. **How best can we go about cleaning, and storing the data to produce reliable results? (Algorithms, data structures, Data engineering, data end use)**
-
----
-
-# 🤝 Let's Connect
-`Data Science` • `Machine Learning` • `Data Engineering` • `AI` • `Analytics`
-I'm open to **internships, graduate opportunities, collaborative projects, and research opportunities**.
-
-
+[Email](mailto:patrickdhatemwa7@gmail.com) · Open to collaborations and graduate opportunities.
