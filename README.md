@@ -2,7 +2,7 @@
 
 ### Data Science Student | Machine Learning | Data Engineering | Analytics
 
-I'm a **BSc. Statistics and Data Science student at Strathmore University**, currently in my third year.
+I'm a **BSc. Statistics and Data Science student at Strathmore University**, currently in my final year.
 
 I enjoy turning data into useful insights, predictive models, and practical applications. My interests span **machine learning, statistical modeling, data engineering, predictive analytics, and applied artificial intelligence**.
 
