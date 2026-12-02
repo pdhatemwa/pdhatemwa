@@ -1,23 +1,28 @@
-## Hi, I'm Patrick Dhatemwa 👋
+<h1 align="center">Hi, I'm Patrick Dhatemwa 👋</h1>
+<p align="center"><b>Data Science • AI Engineering • Data Engineering</b></p>
 
-**Data Science · AI Engineering · Data Engineering**
+<p align="center">
+  Statistics and Data Science student at Strathmore University, building practical AI, analytics and data systems around real business problems.
+</p>
 
-Statistics and Data Science student at Strathmore University and Operations & Data Engineer (Consultant) working on Coinz at Sentzeus.
+---
 
-### Current work — Coinz
-- Developing Zeus, a conversational AI assistant for business intelligence.
-- Building data-driven reporting and analytics using PostgreSQL, Neon and PostHog.
-- Working on data quality, access control and application reliability.
+### 🚀 What I'm working on
+- **Coinz / Sentzeus** — building **Zeus**, a conversational AI assistant for business intelligence.
+- Designing data-driven reporting and analytics using **PostgreSQL, Neon and PostHog**.
+- Contributing to **data quality, access control and application reliability**.
 
-### Selected projects
-- **Uga Stove** — digital field data management platform in pilot.
-- **Luganda AI** — training and evaluating a language model for agricultural advice.
-- **[Retail Data Pipeline](https://github.com/pdhatemwa/Retail-data-pipeline)** — retail data engineering.
-- **[Food Delivery Optimization](https://github.com/pdhatemwa/food-delivery-optimization)** — operational analytics and business insights.
+### 🌱 Selected work
+- **Uga Stove** — digital field data platform currently in pilot.
+- **Luganda AI** — training and evaluating a Luganda language model for agricultural advice.
+- **Retail Data Pipeline** — retail data engineering workflows.
+- **Food Delivery Optimization** — operational analytics and business insights.
 
-### Tech stack
-`Python` `SQL` `R` `PostgreSQL` `Pandas` `Scikit-learn` `TensorFlow` `Hugging Face` `Next.js` `Vercel` `Git`
+### 🛠️ Tech stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,r,postgres,tensorflow,pytorch,git,github,vscode,vercel,ts,js,nextjs,react,nodejs&perline=7" />
+</p>
 
-I build reliable data and AI solutions around real business problems.
-
-[Email](mailto:patrickdhatemwa7@gmail.com) · Open to collaborations and graduate opportunities.
+### 📫 Connect
+- **Email:** [patrickdhatemwa7@gmail.com](mailto:patrickdhatemwa7@gmail.com)
+- Open to **collaborations, graduate opportunities and interesting technical projects**.
